@@ -1,0 +1,6 @@
+{
+  "name": "Optimized Energy Consumption",
+  "description": "An AI-powered application to monitor, analyze, and optimize energy consumption in real-time. Features include consumption prediction, anomaly detection, and smart load control.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
